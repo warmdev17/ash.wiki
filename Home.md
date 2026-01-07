@@ -6,11 +6,11 @@
 
 ## 📚 Mục lục
 
-| Trang | Mô tả |
-|-------|-------|
-| [[Getting Started]] | Hướng dẫn cài đặt và thiết lập ban đầu |
-| [[Command Reference]] | Tài liệu chi tiết về tất cả các lệnh |
-| [[Workflow]] | Hướng dẫn từng bước sử dụng ASH |
+| Trang                 | Mô tả                                  |
+| --------------------- | -------------------------------------- |
+| [[Getting Started]]   | Hướng dẫn cài đặt và thiết lập ban đầu |
+| [[Command Reference]] | Tài liệu chi tiết về tất cả các lệnh   |
+| [[Workflow]]          | Hướng dẫn từng bước sử dụng ASH        |
 
 ---
 
@@ -26,10 +26,10 @@
 
 ## 🔧 Yêu cầu hệ thống
 
-| Phần mềm | Phiên bản tối thiểu |
-|----------|---------------------|
-| Git | 2.0+ |
-| [glab CLI](https://gitlab.com/gitlab-org/cli) | 1.0+ |
+| Phần mềm                                      | Phiên bản tối thiểu |
+| --------------------------------------------- | ------------------- |
+| Git                                           | 2.0+                |
+| [glab CLI](https://gitlab.com/gitlab-org/cli) | 1.0+                |
 
 > 💡 **Mẹo**: Chạy `ash doctor` để kiểm tra xem hệ thống của bạn đã sẵn sàng chưa.
 
@@ -37,8 +37,8 @@
 
 ## 🆘 Hỗ trợ
 
-- **Issues**: [GitHub Issues](https://github.com/warmdev/ash/issues)
-- **Email**: warmdevofficial@gmail.com
+- **Issues**: [GitHub Issues](https://github.com/warmdev17/ash/issues)
+- **Email**: <warmdevofficial@gmail.com>
 
 ---
 
